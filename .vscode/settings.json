@@ -14,6 +14,7 @@
         "rust": "cd \"$dir\" && rustc \"$fileName\" -o \"$fileNameWithoutExt\" && ./\"$fileNameWithoutExt\"; rm -f \"$fileNameWithoutExt\"",
         "r": "cd \"$dir\" && /usr/bin/Rscript \"$fileName\"",
         "julia": "cd \"$dir\" && /home/brendanmcoyne/.juliaup/bin/julia \"$fileName\"",
+        "groovy": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/groovy/current/bin/groovy \"$fileName\""
     },
     "files.exclude": {
     "**/bin": true,
@@ -22,6 +23,7 @@
     
     "code-runner.runInTerminal": false,
     "code-runner.saveFileBeforeRun": true,
+    "code-runner.ignoreSelection": true,
     "editor.occurrencesHighlight": "off",
     "editor.selectionHighlight": false,
     
