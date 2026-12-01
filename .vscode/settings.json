@@ -14,7 +14,8 @@
         "rust": "cd \"$dir\" && rustc \"$fileName\" -o \"$fileNameWithoutExt\" && ./\"$fileNameWithoutExt\"; rm -f \"$fileNameWithoutExt\"",
         "r": "cd \"$dir\" && /usr/bin/Rscript \"$fileName\"",
         "julia": "cd \"$dir\" && /home/brendanmcoyne/.juliaup/bin/julia \"$fileName\"",
-        "groovy": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/groovy/current/bin/groovy \"$fileName\""
+        "groovy": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/groovy/current/bin/groovy \"$fileName\"",
+        "crystal": "cd \"$dir\" && /usr/bin/crystal run \"$fileName\""
     },
     "files.exclude": {
     "**/bin": true,
