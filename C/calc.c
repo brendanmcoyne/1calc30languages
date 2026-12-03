@@ -150,7 +150,3 @@ char *DEC_TO_HEX(int x) {
     return result;
 }
 
-int main() {
-    printf("%i", NOT(10, 3));
-}   
-

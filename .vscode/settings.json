@@ -15,7 +15,8 @@
         "r": "cd \"$dir\" && /usr/bin/Rscript \"$fileName\"",
         "julia": "cd \"$dir\" && /home/brendanmcoyne/.juliaup/bin/julia \"$fileName\"",
         "groovy": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/groovy/current/bin/groovy \"$fileName\"",
-        "crystal": "cd \"$dir\" && /usr/bin/crystal run \"$fileName\""
+        "crystal": "cd \"$dir\" && /usr/bin/crystal run \"$fileName\"",
+        "nim": "/home/brendanmcoyne/.nimble/bin/nim c -r --hints:off \"$fileName\"",
     },
     "files.exclude": {
     "**/bin": true,

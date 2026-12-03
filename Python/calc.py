@@ -19,51 +19,33 @@ def MOD(x, y):
     return inc
 
 def EXP(x, y):
-    return x**y
+    result = 1
+    for _ in range(0,y):
+        result = result * x
+    return result
 
 ##### BOOLEAN #####
 
 def AND(x,y):
-    if x and y:
-        return True
-    else: 
-        return False
+    return x and y
 
 def OR(x,y):
-    if x or y:
-        return True
-    else: 
-        return False
+    return x or y
     
 def NOT(x):
-    if x:
-        return False
-    else: 
-        return True
+    return not x
     
 def NAND(x,y):
-    if not (x and y):
-        return True
-    else: 
-        return False 
+    return not (x and y)
 
 def XOR(x,y):
-    if (x and not y) or (not x and y):
-        return True
-    else: 
-        return False  
+    return (x and not y) or (not x and y)
 
 def NOR(x,y):
-    if not x and not y:
-        return True
-    else: 
-        return False 
+    return not x and not y
 
 def XNOR(x,y):
-    if (x and y) or (not x and not y):
-        return True
-    else: 
-        return False 
+    return (x and y) or (not x and not y)
 
 ##### CONVERSIONS #####
 
@@ -128,4 +110,4 @@ def DEC_TO_HEX(x):
         inc = inc - 1
     return result
 
-print(DEC_TO_HEX(79))
+print(EXP(7, 2))
