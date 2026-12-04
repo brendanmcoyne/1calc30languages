@@ -18,6 +18,7 @@
         "crystal": "cd \"$dir\" && /usr/bin/crystal run \"$fileName\"",
         "nim": "/home/brendanmcoyne/.nimble/bin/nim c -r --hints:off \"$fileName\"",
         "d": "cd $dir && /usr/bin/ldc2 $fileName -of=$fileNameWithoutExt && ./$fileNameWithoutExt",
+        "scala": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/scala/current/bin/scala run \"$fileName\"",
     },
     "files.exclude": {
     "**/bin": true,

@@ -1,0 +1,27 @@
+{
+  "name": "scala",
+  "argv": [
+    "/home/brendanmcoyne/.sdkman/candidates/scala/3.10.1/libexec/scala-cli",
+    "--cli-default-scala-version",
+    "3.10.1",
+    "--repository",
+    "file:///home/brendanmcoyne/.sdkman/candidates/scala/current/maven2",
+    "--prog-name",
+    "scala",
+    "--skip-cli-updates",
+    "bsp",
+    "--json-options",
+    "/home/brendanmcoyne/1calc30languages/Scala/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "/home/brendanmcoyne/1calc30languages/Scala/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "/home/brendanmcoyne/1calc30languages/Scala/.scala-build/ide-envs.json",
+    "/home/brendanmcoyne/1calc30languages/Scala/calc.scala"
+  ],
+  "version": "1.18.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
