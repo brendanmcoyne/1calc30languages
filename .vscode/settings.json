@@ -19,6 +19,7 @@
         "nim": "/home/brendanmcoyne/.nimble/bin/nim c -r --hints:off \"$fileName\"",
         "d": "cd $dir && /usr/bin/ldc2 $fileName -of=$fileNameWithoutExt && ./$fileNameWithoutExt",
         "scala": "cd \"$dir\" && /home/brendanmcoyne/.sdkman/candidates/scala/current/bin/scala run \"$fileName\"",
+        "fsharp": "cd \"$dir\" && dotnet fsi --exec \"$fileName\"",
     },
     "files.exclude": {
     "**/bin": true,
